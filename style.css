@@ -1,0 +1,15 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+button {
+  padding: 8px 12px;
+  margin: 5px 0;
+}
+
+input, textarea {
+  width: 300px;
+  display: block;
+  margin: 5px 0;
+}

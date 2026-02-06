@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Daily Activity</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>📘 Catatan Aktivitas Harian</h1>
+
+  <button id="addBtn">➕ Add Activity</button>
+
+  <div id="formArea" style="display:none;">
+    <h3>Tambah Aktivitas</h3>
+
+    <input type="date" id="tanggal">
+    <input type="text" id="aktivitas" placeholder="Nama aktivitas">
+    <textarea id="deskripsi" placeholder="Deskripsi"></textarea>
+
+    <br><br>
+    <button id="saveBtn">💾 Save</button>
+  </div>
+
+    <h2>📋 Daftar Aktivitas</h2>
+
+    <table border="1" cellpadding="5">
+    <thead>
+        <tr>
+        <th>Tanggal</th>
+        <th>Aktivitas</th>
+        <th>Deskripsi</th>
+        </tr>
+    </thead>
+    <tbody id="activityTable"></tbody>
+    </table>
+
+
+  <script src="renderer.js"></script>
+</body>
+</html>
+
